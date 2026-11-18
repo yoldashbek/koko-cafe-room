@@ -21,9 +21,9 @@ const menuItems = [
   {id:21, category:"sauces", price:5000, uz:"Tomat ketchup (30 g)", ru:"Томатный кетчуп (30 г)", image:"https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDgxNi9tcWhEOHIuanBlZw.webp"},
   {id:22, category:"sauces", price:5000, uz:"Sarimsoqli sous (30 g)", ru:"Чесночный соус (30 г)", image:"https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI0MTAyMS8zREtKZ3oucG5n.webp"},
   {id:23, category:"sauces", price:5000, uz:"Pishloqli sous (30 g)", ru:"Соус сырный (30 г)", image:"https://www.koolinar.ru/all_image/life_hacks/0/99/life-hack-5f6fd1f0-9c93-4fe5-9764-7d1d0c460ce4_large.webp"},
-  {id:24, category:"salads", price:45000, uz:"Olivye salati (250 g)", ru:"Салат оливье (250 г)", image:"https://avatars.mds.yandex.net/get-vertis-journal/4466156/0102e539-67ae-4992-aa91-303b1d484358.jpg/1600x1600"},
-  {id:25, category:"salads", price:40000, uz:"Vinegret salati (250 g)", ru:"Салат винегрет (250 г)", image:"https://static.eldorado.ru/promo/src/klassicheskij-vinegret/img/img9.webp"},
-  {id:26, category:"salads", price:70000, uz:"Shiitake salati (250 g)", ru:"Салат шитаки (250 г)", image:"https://i.ytimg.com/vi/R-kmGRRN3Mw/maxresdefault.jpg"},
+  // {id:24, category:"salads", price:45000, uz:"Olivye salati (250 g)", ru:"Салат оливье (250 г)", image:"https://avatars.mds.yandex.net/get-vertis-journal/4466156/0102e539-67ae-4992-aa91-303b1d484358.jpg/1600x1600"},
+  // {id:25, category:"salads", price:40000, uz:"Vinegret salati (250 g)", ru:"Салат винегрет (250 г)", image:"https://static.eldorado.ru/promo/src/klassicheskij-vinegret/img/img9.webp"},
+  // {id:26, category:"salads", price:70000, uz:"Shiitake salati (250 g)", ru:"Салат шитаки (250 г)", image:"https://i.ytimg.com/vi/R-kmGRRN3Mw/maxresdefault.jpg"},
   
   {id:28, category:"sides", price:20000, uz:"Aydaхо kartoshkasi", ru:"Картофель Айдахо", image:"https://static.tildacdn.com/tild3132-3861-4132-b133-316138393737/1_1.jpg"},
   {id:29, category:"hot", price:40000, uz:"Osma sho‘rva (320 g)", ru:"Осма шурпа (320 г)", image:"https://i.ytimg.com/vi/vAf2rdmsSwo/maxresdefault.jpg"},
@@ -45,7 +45,8 @@ const menuItems = [
 const categories = [
   ["all","Barchasi","Все"],["pasta","Pasta","Паста"],["fast","Fast food","Фастфуд"],
   ["burgers","Burgerlar","Бургеры"],["wok","Wok","Вок"],["hot","Issiq taomlar","Горячее"],
-  ["salads","Salatlar","Салаты"],["sides","Gazaklar","Закуски"],["sauces","Souslar","Соусы"],["drinks","Ichimliklar","Напитки"]
+  // ["salads","Salatlar","Салаты"],
+  ["sides","Gazaklar","Закуски"],["sauces","Souslar","Соусы"],["drinks","Ichimliklar","Напитки"]
 ];
 const translations = {
   uz:{home:"Bosh sahifa",menu:"Menyu",location:"Manzil",eyebrow:"TASTE THE MOMENT",heroDescription:"Har bir lahzada o‘zgacha ta’m va yoqimli muhit.",exploreMenu:"MENYUNI KO‘RISH",scroll:"PASTGA TUSHING",introLeft:"YAXSHI TA’M",introMiddle:"ILIQLIK",introRight:"YOQIMLI LAHZA",ourSelection:"BIZNING TANLOV",menuTitle:"Bizning menyu",menuNote:"O‘zingiz yoqtirgan ta’mni tanlang.",priceNote:"Narxlar so‘mda ko‘rsatilgan. Menyudagi mavjudlik bo‘yicha xodimlarimizdan so‘rang.",findUs:"BIZNI TOPING",visitTitle:"Sizni kutamiz.",visitCopy:"Bizga tashrif buyuring — manzilni xaritadan ko‘rishingiz mumkin.",visitHours:"Dushanbadan–Shanbagacha | Soat 08:00 dan 00:00 gacha ishlaymiz",openMap:"XARITADA KO‘RISH",callUs:"QO‘NG‘IROQ QILING",rights:"Barcha huquqlar himoyalangan.",backTop:"YUQORIGA ↑",search:"Qidirish...",items:"ta mahsulot"},
